@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diangkut, Bukan Dikelola: Peta Prioritas Krisis Sampah 15 Kabupaten/Kota Lampung Menuju 100% Terkelola 2029</title>
+<meta name="claude:search" content="Dashboard data interaktif bertema terang bergaya publikasi data internasional tentang sampah tak terkelola di 15 kabupaten/kota Provinsi Lampung. Kartu grafik punya tab Grafik/Tabel, unduh CSV dan PNG, garis waktu dengan tombol putar 2020–2029, peta menara 3D 2023 dan 2026 yang bisa diputar, ruang klaster 3D, lanskap kebijakan 3D, simulasi target 2029, dan rekomendasi.">
+<meta name="description" content="Diangkut, Bukan Dikelola: peta prioritas krisis sampah 15 kabupaten/kota Lampung menuju 100% terkelola 2029. Tim Tree Frog, Politeknik Siber dan Sandi Negara.">
+<link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/plex-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#ringkasan">Lewati ke isi</a>
+
+<header class="mast">
+  <a class="brand" href="#top" aria-label="Kembali ke atas">
+    <svg width="30" height="30" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="6" fill="#16263b"/><rect x="8" y="18" width="5" height="11" rx="1" fill="#d4ff00"/><rect x="15.5" y="11" width="5" height="18" rx="1" fill="#ff4f2b"/><rect x="23" y="7" width="5" height="22" rx="1" fill="#ff4f2b"/><rect x="23" y="22" width="5" height="7" rx="1" fill="#d4ff00"/></svg>
+    <div><b>Diangkut, Bukan Dikelola</b><span>Data sampah Lampung</span></div>
+  </a>
+  <div class="meta"><i></i><span id="topPill"></span></div>
+  <nav class="acts" aria-label="Tautan cepat">
+    <a class="mbtn" href="#kemajuan"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg><span class="t">Timelapse</span></a>
+    <a class="mbtn" href="#data"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 2v8m-3.5-3.5L8 10l3.5-3.5M2.5 13.5h11"/></svg><span class="t">Unduh data</span></a>
+    <a class="mbtn v" href="#kutip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 3.5h10v9H3zM5.5 6.5h5M5.5 9h3.5"/></svg><span class="t">Kutip</span></a>
+  </nav>
+</header>
+
+<div class="page" id="top">
+<aside class="toc" aria-label="Isi halaman dan kendali tampilan">
+  <a class="back" href="#top">Kembali ke atas ↑</a>
+  <nav class="nav" aria-label="Bagian dashboard">
+    <a href="#ringkasan"><i>01</i>Ringkasan eksekutif</a>
+    <a href="#peta"><i>02</i>Di mana masalahnya</a>
+    <a href="#kemajuan"><i>03</i>Dari tahun ke tahun</a>
+    <a href="#diangkut"><i>04</i>Diangkut, bukan dikelola</a>
+    <a href="#akar"><i>05</i>Akar masalah</a>
+    <a href="#simulasi"><i>06</i>Simulasi 2029</a>
+    <a href="#rekomendasi"><i>07</i>Rekomendasi</a>
+    <a href="#data"><i>08</i>Data &amp; metode</a>
+    <a href="#kutip"><i>09</i>Kutip &amp; gunakan ulang</a>
+  </nav>
+  <details class="ctl" id="ctl" open><summary>Kendali tampilan: cakupan, klaster, profil</summary>
+  <div class="side-blocks">
+    <div class="side-block">
+      <h4>Cakupan data</h4>
+      <label class="switch" id="lblLamsel"><input type="checkbox" id="tglLamsel" checked><span class="track" aria-hidden="true"></span><span><b>Sertakan Lampung Selatan</b><span id="lamselNote"></span></span></label>
+    </div>
+    <div class="side-block">
+      <h4>Klaster daerah</h4>
+      <div class="kl-list" id="klList" role="group" aria-label="Filter klaster"></div>
+    </div>
+    <div class="side-block">
+      <h4>Profil daerah</h4>
+      <select id="selKab" aria-label="Buka profil daerah"><option value="">Pilih kabupaten/kota</option></select>
+    </div>
+  </div>
+  </details>
+  <div class="side-foot"><b>Tim Tree Frog</b><br>Politeknik Siber dan Sandi Negara<br><span id="sideDate"></span></div>
+</aside>
+
+<div class="main">
+<header class="art-head">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow"><span>Subtema lingkungan</span><span>Provinsi Lampung</span><span>15 kabupaten/kota</span></div>
+      <h1>Diangkut, <em>Bukan</em> Dikelola</h1>
+      <p class="dek" id="dek"></p>
+      <div class="byline">Oleh <b>Tim Tree Frog</b> · Politeknik Siber dan Sandi Negara</div>
+      <div class="byline-links">
+        <a href="#kutip"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 3.5h10v9H3zM5.5 6.5h5M5.5 9h3.5"/></svg>Kutip karya ini</a>
+        <a href="#gunakan-ulang"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M6 6.2a2.4 2.4 0 1 0 0 3.6"/></svg>Gunakan ulang</a>
+        <a href="#data"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 2v8m-3.5-3.5L8 10l3.5-3.5M2.5 13.5h11"/></svg>Unduh data</a>
+        <a href="media/timelapse_sampah_lampung_2020_2029.mp4"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4.5 3v10l8-5z"/></svg>Video timelapse</a>
+      </div>
+      <p class="updated" id="updated"></p>
+    </div>
+    <div class="headstat">
+      <div class="v"><span>+<span data-v="need"></span></span></div>
+      <div class="l">poin per tahun dibutuhkan agar Lampung mencapai <b>100% terkelola pada 2029</b>, atau <span data-v="ratio"></span> kali laju 2023–2026 (+<span data-v="hist"></span> poin per tahun).</div>
+      <div class="s">Dihitung dari SIPSN KLH 2026 dan Kepgub Lampung 2025; target RPJMN 2025–2029</div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= 01 RINGKASAN ================= -->
+<section class="block" id="ringkasan" data-export="1">
+  <div class="sec-head"><div class="wrap">
+    <div class="sec-num"><b>01</b>Ringkasan eksekutif</div>
+    <h2><mark class="hl"><span data-v="tak_pct"></span>%</mark> sampah Lampung tidak terkelola, dan <em>separuhnya</em> datang dari tiga daerah</h2>
+    <p class="lede">Setiap hari <b><span data-v="tak_ton"></span> ton</b> sampah di 15 kabupaten/kota tidak terkelola, atau sekitar <b><span data-v="tak_tahun"></span> juta ton</b> setahun bila laju harian 2026 tetap. Kenaikan capaian provinsi hanya bertumpu pada satu angka yang belum terverifikasi, dan faktor yang konsisten berkaitan dengan capaian adalah TPA open dumping.</p>
+  </div></div>
+  <div class="wrap">
+    <div class="contents">
+      <div>
+        <h4>Isi halaman ini</h4>
+        <ol>
+          <li><a href="#peta"><span>Tiga daerah menanggung separuh sampah tak terkelola</span></a></li>
+          <li><a href="#kemajuan"><span>Tanpa Lampung Selatan, capaian tidak bergerak sejak 2023</span></a></li>
+          <li><a href="#diangkut"><span>Dua angka resmi untuk daerah yang sama berselisih hingga <span data-v="max_selisih"></span> poin</span></a></li>
+          <li><a href="#akar"><span>Masalahnya ada di TPA, bukan di kekayaan daerah</span></a></li>
+          <li><a href="#simulasi"><span>Di mana satu langkah memberi hasil terbesar</span></a></li>
+          <li><a href="#rekomendasi"><span>Empat rekomendasi dengan bukti, pelaku, dan indikator</span></a></li>
+          <li><a href="#data"><span>Data, metode, dan keterbatasan</span></a></li>
+          <li><a href="#kutip"><span>Kutip dan gunakan ulang karya ini</span></a></li>
+        </ol>
+      </div>
+      <div class="side-cards">
+        <h4>Jelajahi</h4>
+        <a class="side-card v" href="#kemajuan"><span class="ic"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4.5 3v10l8-5z"/></svg></span><span><b>Timelapse</b><span>Capaian 2020 sampai target 2029</span></span><span class="go">→</span></a>
+        <a class="side-card" href="#data"><span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 12.5V7M6.3 12.5V4M9.7 12.5V8.5M13 12.5V5.5"/></svg></span><span><b>Data</b><span>Unduh semua tabel (CSV)</span></span><span class="go">→</span></a>
+        <a class="side-card" href="#metode"><span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 2.5h6l2.5 2.5v8.5H4zM6 7.5h4.5M6 10h4.5"/></svg></span><span><b>Metode</b><span>Cara hitung dan keterbatasan</span></span><span class="go">→</span></a>
+      </div>
+    </div>
+
+    <div class="grid">
+      <figure class="gc s12" data-chart="ch3d" data-mode="gl" id="g-ch3d">
+        <figcaption class="gc-head">
+          <div><h3 class="gc-title">Menara sampah 15 kabupaten/kota <span class="gc-time" id="yr3dLabel"></span></h3>
+          <p class="gc-sub">Tinggi menara = timbulan sampah per hari; bagian neon terkelola, bagian merah tidak. Seret untuk memutar 360°, gulir untuk memperbesar, klik menara untuk profil daerah.</p></div>
+          <span class="gc-mark"><i></i>3D interaktif</span>
+        </figcaption>
+        <div class="gc-bar"><div class="gc-tabs" role="tablist"></div><div class="seg" id="baseMode" role="group" aria-label="Warna wilayah"></div></div>
+        <div class="gc-body">
+          <div class="gl-stage">
+            <div id="ch3d" class="chart h600 gl-chart" role="img" aria-label="Peta 3D: menara timbulan sampah per kabupaten/kota, bagian terkelola dan tak terkelola"></div>
+            <div class="gl-hint">Seret · putar · perbesar</div>
+            <div class="gl-year" id="yr3dWater"></div>
+            <div class="gl-ctrl"><button class="icon-btn" data-cam="rotate" data-target="ch3d">Putar</button><button class="icon-btn" data-cam="top" data-target="ch3d">Atas</button><button class="icon-btn" data-cam="side" data-target="ch3d">Samping</button><button class="icon-btn" data-cam="reset" data-target="ch3d">Atur ulang</button></div>
+          </div>
+          <div class="tl yrs" id="tl3d">
+            <button class="tl-play" id="play3d" aria-label="Putar 2023 ke 2026"></button>
+            <div class="tl-seg" id="yr3d" role="group" aria-label="Tahun data peta 3D"></div>
+            <div class="tl-msg" id="msg3d"></div>
+          </div>
+          <div class="gl-legend" id="leg3d"></div>
+          <div class="gl-note" id="note3d"></div>
+        </div>
+        <footer class="gc-foot"><p><b>Sumber data:</b> SIPSN KLH update 2026; Kepgub Lampung G/146/V.10/HK/2025 Tabel 2.1 (2023) dan 2.3 (operasi TPA); batas wilayah geoBoundaries (BPS, WFP, OCHA ROAP; CC BY 3.0 IGO), indikatif – <a href="#data">Pelajari data ini</a></p></footer>
+      </figure>
+      <div class="s12 kpis wide" id="kpis"></div>
+    </div>
+    <div class="story" id="story"></div>
+    <p class="muted" id="selStrip" style="font-size:13px;margin-top:12px" aria-live="polite"></p>
+  </div>
+</section>
+
+<!-- ================= 02 PETA ================= -->
+<section class="block" id="peta" data-export="1">
+  <div class="sec-head"><div class="wrap">
+    <div class="sec-num"><b>02</b>Insight 1 dan 2 · Di mana masalahnya</div>
+    <h2>Tiga daerah menanggung <em>separuh</em> sampah tak terkelola, dan hampir semua daerah masih bergantung pada TPA open dumping</h2>
+    <p class="lede">Batang menunjukkan ton sampah tak terkelola per hari, dan garis menunjukkan porsi kumulatifnya. Empat peta kecil menunjukkan kondisi di balik angka itu. Klik batang atau wilayah mana pun untuk membuka profil daerah.</p>
+  </div></div>
+  <div class="wrap">
+    <div class="grid">
+      <figure class="gc s7" data-chart="chPareto">
+        <figcaption class="gc-head"><div><h3 class="gc-title">Sampah tak terkelola per daerah <span class="gc-time">2026</span></h3>
+          <p class="gc-sub">Ton per hari dan porsi kumulatif terhadap total provinsi. Batang merah = tiga daerah prioritas.</p></div></figcaption>
+        <div class="gc-bar"><div class="gc-tabs" role="tablist"></div></div>
+        <div class="gc-body"><div id="chPareto" class="chart h600" role="img" aria-label="Diagram Pareto sampah tak terkelola"></div></div>
+        <footer class="gc-foot"><p><b>Sumber data:</b> SIPSN KLH update 2026 – <a href="#data">Pelajari data ini</a><br>Sampah tak terkelola = timbulan × (100 − % terkelola) / 100.</p></footer>
+      </figure>
+      <figure class="gc s5" data-chart="minis">
+        <figcaption class="gc-head"><div><h3 class="gc-title">Empat kondisi di balik angka</h3>
+          <p class="gc-sub">Wilayah bergaris putus = di luar filter klaster.</p></div></figcaption>
+        <div class="gc-bar"><div class="gc-tabs" role="tablist"></div></div>
+        <div class="gc-body"><div class="multiples">
+          <div class="mini"><h4>% sampah terkelola 2026</h4><div id="mPct" class="chart" role="img" aria-label="Peta persentase terkelola"></div><div class="leg" id="lPct"></div></div>
+          <div class="mini"><h4>Operasi TPA aktual (DLH 2024)</h4><div id="mTpa" class="chart" role="img" aria-label="Peta operasi TPA"></div><div class="leg" id="lTpa"></div></div>
+          <div class="mini"><h4>Status RIPS (SIPSN 2026)</h4><div id="mRips" class="chart" role="img" aria-label="Peta status RIPS"></div><div class="leg" id="lRips"></div></div>
+          <div class="mini"><h4>Bank sampah aktif per 100 ribu penduduk</h4><div id="mBsu" class="chart" role="img" aria-label="Peta bank sampah"></div><div class="leg" id="lBsu"></div></div>
+        </div></div>
+        <footer class="gc-foot"><p><b>Sumber data:</b> SIPSN KLH 2026; Kepgub Lampung G/146/V.10/HK/2025 Tabel 2.3; BPS Lampung (penduduk 2025) – <a href="#data">Pelajari data ini</a></p></footer>
+      </figure>
+    </div>
+    <div class="grid">
+      <div class="note o s6">
+        <div class="k">Insight 1</div>
+        <h3><span data-v="tak_pct"></span>% sampah tidak terkelola, dan tidak ada satu pun daerah yang punya RIPS sah</h3>
+        <ul>
+          <li><b><span data-v="tak_ton"></span></b> dari <span data-v="timbulan"></span> ton/hari timbulan tidak terkelola. Capaian provinsi <span data-v="pct26"></span>%, di bawah rata-rata nasional <span data-v="nas"></span>%.</li>
+          <li><b><span data-v="rips_sah"></span> dari <span data-v="n_kab"></span></b> daerah punya Rencana Induk Pengelolaan Sampah (RIPS) yang disahkan; <span data-v="rips_doc"></span> daerah sudah punya dokumen atau draf.</li>
+          <li><b><span data-v="od_aktual"></span> dari <span data-v="n_kab"></span></b> daerah masih mengoperasikan sedikitnya satu TPA secara open dumping (DLH 2024).</li>
+        </ul>
+      </div>
+      <div class="note s6">
+        <div class="k">Insight 2</div>
+        <h3>Tiga daerah = <span data-v="top3_share"></span>% masalah</h3>
+        <p><span data-v="top3_list"></span> menanggung <b><span data-v="top3_share"></span>%</b> sampah tak terkelola provinsi, dan delapan daerah teratas menanggung <span data-v="top8_share"></span>%. Kebijakan yang dibagi rata ke 15 daerah kehilangan daya ungkit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 KEMAJUAN ================= -->
+<section class="block" id="kemajuan" data-export="1">
+  <div class="sec-head"><div class="wrap">
+    <div class="sec-num"><b>03</b>Insight 3 · Dari tahun ke tahun</div>
+    <h2>Tanpa satu angka Lampung Selatan, capaian provinsi <em>tidak bergerak</em> sejak 2023</h2>
+    <p class="lede">Tekan tombol putar untuk melihat capaian tahun demi tahun, dari 2020 sampai target 2029. Hanya tahun yang punya angka resmi yang diberi titik; tidak ada nilai yang diisi dengan perkiraan. Matikan sakelar <b>Sertakan Lampung Selatan</b> di panel kiri untuk melihat posisi Lampung tanpa angka yang belum terverifikasi.</p>
+  </div></div>
+  <div class="wrap">
+    <div class="grid">
+      <figure class="gc s12" data-chart="chTrend" id="g-trend">
+        <figcaption class="gc-head"><div><h3 class="gc-title">Capaian pengelolaan sampah Provinsi Lampung <span class="gc-time" id="trendTime"></span></h3>
+          <p class="gc-sub">% timbulan sampah yang terkelola (pengurangan + penanganan) menurut dua cara hitung resmi, beserta jalur ke target 100% pada 2029 (RPJMN 2025–2029).</p></div>
+          <span class="gc-mark"><i></i>Timelapse</span></figcaption>
+        <div class="gc-bar"><div class="gc-tabs" role="tablist"></div></div>
+        <div class="gc-body"><div id="chTrend" class="chart h520" role="img" aria-label="Capaian pengelolaan sampah Lampung 2020 sampai 2026 dan jalur target 2029"></div>
+          <div class="tl" id="tlTrend">
+            <button class="tl-play" id="playTrend" aria-label="Putar timelapse 2020–2029"></button>
+            <div class="tl-track"><input type="range" id="rngTrend" min="2020" max="2029" step="1" value="2029" aria-label="Tahun"><div class="tl-ticks" id="ticksTrend"></div></div>
+            <output class="tl-year" id="yrTrend"></output>
+          </div>
+        </div>
+        <footer class="gc-foot"><p><b>Sumber data:</b> DLH Provinsi Lampung (2020–2022, total provinsi); Kepgub Lampung G/146/V.10/HK/2025 Tabel 2.1 dan 2.2 (2023); SIPSN KLH update 2026; target: Perpres 12/2025 tentang RPJMN 2025–2029 – <a href="#data">Pelajari data ini</a> · <a href="media/timelapse_sampah_lampung_2020_2029.mp4">Video timelapse (MP4)</a><br>Catatan: 2024–2025 tidak punya angka resmi yang terbuka untuk publik, jadi tidak diisi. Jalur target dan proyeksi adalah aritmetika, bukan data.</p></footer>
+      </figure>
+    </div>
+    <div class="grid">
+      <figure class="gc s7" data-chart="chSlope">
+        <figcaption class="gc-head"><div><h3 class="gc-title">Capaian per daerah <span class="gc-time">2023 vs. 2026</span></h3>
+          <p class="gc-sub">% sampah terkelola versi KLH (2023) dan SIPSN (2026). Garis biru naik, garis merah turun.</p></div></figcaption>
+        <div class="gc-bar"><div class="gc-tabs" role="tablist"></div></div>
+        <div class="gc-body"><div id="chSlope" class="chart h560" role="img" aria-label="Grafik lereng capaian per daerah 2023 dan 2026"></div></div>
+        <footer class="gc-foot"><p><b>Sumber data:</b> Kepgub Lampung G/146/V.10/HK/2025 Tabel 2.1; SIPSN KLH update 2026 – <a href="#data">Pelajari data ini</a></p></footer>
+      </figure>
+      <figure class="gc s5" data-chart="chRank">
+        <figcaption class="gc-head"><div><h3 class="gc-title">Peringkat nasional <span class="gc-time">2026</span></h3>
+          <p class="gc-sub">% sampah terkelola, 38 provinsi. Garis putus = rata-rata nasional.</p></div></figcaption>
+        <div class="gc-bar"><div class="gc-tabs" role="tablist"></div></div>
+        <div class="gc-body"><div id="chRank" class="chart h560" role="img" aria-label="Peringkat 38 provinsi"></div></div>
+        <footer class="gc-foot"><p><b>Sumber data:</b> SIPSN KLH update 2026 (<span data-v="n_kab_nas"></span> entri kab/kota), dijumlahkan per provinsi dengan bobot timbulan – <a href="#data">Pelajari data ini</a></p></footer>
+      </figure>
+    </div>
+    <div class="grid">
+      <div class="note o s6">
+        <div class="k">Insight 3</div>
+        <h3>Tanpa Lampung Selatan, capaian Lampung stagnan di <span data-v="pct26_x"></span>%</h3>
+        <ul>
+          <li>Dengan 15 daerah: <span data-v="pct23"></span>% (2023) → <span data-v="pct26"></span>% (2026). Tanpa Lampung Selatan: <span data-v="pct23_x"></span>% → <b><span data-v="pct26_x"></span>%</b>.</li>
+          <li>Peringkat nasional turun dari ke-<span data-v="rank"></span> menjadi <b>ke-<span data-v="rank_x"></span> dari <span data-v="nprov"></span></b> provinsi (median provinsi <span data-v="median_prov"></span>%).</li>
+          <li>Lampung Selatan melaporkan <span data-v="lamsel_pct"></span>%. Padahal DLH 2024 mencatat salah satu TPA-nya beroperasi open dumping, dan status verifikasinya belum “ACC KLHK”.</li>
+        </ul>
+      </div>
+      <div class="note s6">
+        <div class="k">Dua cara hitung, dua cerita</div>
+        <h3>Versi DLH sekitar <span data-v="dlh_lo"></span>–<span data-v="dlh_hi"></span>% sejak 2020; versi KLH 2023 hanya <span data-v="pct23"></span>%</h3>
+        <p>Untuk tahun yang sama (2023), dua angka resmi berselisih <b><span data-v="gap23"></span> poin</b>. Versi DLH menghitung sampah yang diangkut ke TPA, termasuk TPA open dumping, sebagai “penanganan”; versi KLH tidak (catatan Kepgub Tabel 2.1). Mencapai 100% pada 2029 menuntut <b>+<span data-v="need"></span> poin per tahun</b>, <span data-v="ratio"></span> kali laju 2023–2026 (+<span data-v="hist"></span> poin per tahun).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 DIANGKUT ================= -->
+<section class="block" id="diangkut" data-export="1">
+  <div class="sec-head"><div class="wrap">
+    <div class="sec-num"><b>04</b>Insight 5 · Keandalan data</div>
+    <h2>Diangkut, <em>bukan</em> dikelola: dua angka resmi untuk daerah yang sama bisa berselisih hingga <span data-v="max_selisih"></span> poin</h2>
+    <p class="lede">Versi DLH Provinsi menghitung sampah yang diangkut ke TPA sebagai “penanganan”. Versi KLH tidak menghitung TPA open dumping. Jarak antara dua titik menunjukkan sampah yang hanya <b>dipindahkan</b>, bukan dikelola.</p>
+  </div></div>
+  <div class="wrap">
+    <div class="grid">
+      <figure class="gc s6" data-chart="chDumbbell">
+        <figcaption class="gc-head"><div><h3 class="gc-title">Dua versi capaian <span class="gc-time">2023</span></h3>
+          <p class="gc-sub">○ versi DLH (diangkut dihitung) · ■ versi KLH (open dumping tidak dihitung). Urut menurut selisih.</p></div></figcaption>
+        <div class="gc-bar"><div class="gc-tabs" role="tablist"></div></div>
+        <div class="gc-body"><div id="chDumbbell" class="chart h460" role="img" aria-label="Perbandingan dua versi capaian 2023"></div></div>
+        <footer class="gc-foot"><p><b>Sumber data:</b> Kepgub Lampung G/146/V.10/HK/2025, Tabel 2.2 (DLH Provinsi) dan Tabel 2.1 (KLH) – <a href="#data">Pelajari data ini</a><br>Versi DLH dibatasi maksimum 100%.</p></footer>
+      </figure>
+      <figure class="gc s6" data-chart="chKapita">
+        <figcaption class="gc-head"><div><h3 class="gc-title">Timbulan per kapita: ditimbang atau diperkirakan? <span class="gc-time">2026</span></h3>
+          <p class="gc-sub">kg/orang/hari = timbulan 2026 ÷ penduduk 2025. Merah = <span data-v="faktor_n"></span> kabupaten di kisaran sempit <span data-v="faktor_lo"></span>–<span data-v="faktor_hi"></span>.</p></div></figcaption>
+        <div class="gc-bar"><div class="gc-tabs" role="tablist"></div></div>
+        <div class="gc-body"><div id="chKapita" class="chart h460" role="img" aria-label="Timbulan per kapita per daerah"></div></div>
+        <footer class="gc-foot"><p><b>Sumber data:</b> SIPSN KLH update 2026; BPS Provinsi Lampung (penduduk 2025) – <a href="#data">Pelajari data ini</a></p></footer>
+      </figure>
+    </div>
+    <div class="grid">
+      <div class="panel s8">
+        <h3>Label TPA dan kondisi lapangan</h3>
+        <div class="sub">Jenis TPA di SIPSN 2026 dibandingkan metode operasional aktual menurut DLH Provinsi (2024). Klik baris untuk profil.</div>
+        <div class="tw" style="margin-top:10px"><table id="tblLabel"></table></div>
+        <div class="src">SIPSN KLH update 2026; Kepgub Lampung G/146/V.10/HK/2025 Tabel 2.1, 2.2, dan 2.3.</div>
+      </div>
+      <div class="note o s4">
+        <div class="k">Insight 5</div>
+        <h3>Sistem pencatatan ikut menyamarkan masalah</h3>
+        <ul>
+          <li>Dua versi resmi capaian 2023 berselisih lebih dari 20 poin di <b><span data-v="selisih20"></span> daerah</b>. Bandar Lampung: <span data-v="bdl_dlh"></span>% versi DLH, tetapi <span data-v="bdl_klh"></span>% versi KLH.</li>
+          <li><span data-v="label_mismatch_n"></span> daerah berlabel <i>controlled landfill</i> di SIPSN 2026 (<span data-v="label_mismatch"></span>) mengoperasikan TPA secara open dumping menurut DLH 2024.</li>
+          <li>Di <span data-v="dok_beda"></span> daerah, jenis TPA di dokumen berbeda dari operasi aktual.</li>
+          <li>Timbulan <span data-v="faktor_n"></span> kabupaten berkumpul di <span data-v="faktor_lo"></span>–<span data-v="faktor_hi"></span> kg/orang/hari. Pola ini mengisyaratkan faktor estimasi seragam, bukan hasil penimbangan.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 AKAR ================= -->
+<section class="block" id="akar" data-export="1">
+  <div class="sec-head"><div class="wrap">
+    <div class="sec-num"><b>05</b>Insight 4 · Akar masalah</div>
+    <h2>Masalahnya ada di <em>TPA</em>, bukan di kekayaan atau kemiskinan daerah</h2>
+    <p class="lede">Korelasi peringkat (Spearman) antara tiap faktor dan % sampah terkelola 2026, dengan interval kepercayaan 95% hasil bootstrap 2.000 kali. Titik di kiri nol berarti makin tinggi faktor, makin rendah capaian. Garis yang memotong nol berarti tidak ada asosiasi yang terdeteksi.</p>
+  </div></div>
+  <div class="wrap">
+    <div class="grid">
+      <figure class="gc s6" data-chart="chForest">
+        <figcaption class="gc-head"><div><h3 class="gc-title">Faktor yang berkaitan dengan capaian <span class="gc-time">2026</span></h3>
+          <p class="gc-sub">● 15 daerah · ◆ tanpa Lampung Selatan (14 daerah). Merah = signifikan pada 5%.</p></div></figcaption>
+        <div class="gc-bar"><div class="gc-tabs" role="tablist"></div></div>
+        <div class="gc-body"><div id="chForest" class="chart h460" role="img" aria-label="Korelasi Spearman faktor dengan capaian"></div></div>
+        <footer class="gc-foot"><p><b>Sumber data:</b> dihitung tim dari SIPSN KLH 2026 dan BPS Lampung 2025 – <a href="#metode">Metode</a><br>Korelasi = asosiasi, bukan sebab-akibat (n = 15).</p></footer>
+      </figure>
+      <figure class="gc s6" data-chart="chScatter">
+        <figcaption class="gc-head"><div><h3 class="gc-title">Empat tipe daerah <span class="gc-time">2026</span></h3>
+          <p class="gc-sub">Kepadatan penduduk vs % terkelola, skala log. Ukuran titik = sampah tak terkelola.</p></div></figcaption>
+        <div class="gc-bar"><div class="gc-tabs" role="tablist"></div></div>
+        <div class="gc-body"><div id="chScatter" class="chart h460" role="img" aria-label="Sebaran klaster daerah"></div></div>
+        <footer class="gc-foot"><p><b>Sumber data:</b> SIPSN KLH 2026; BPS Lampung 2025 – <a href="#metode">Metode</a><br>Klaster Ward k = 4 atas % terkelola, log kepadatan, status TPA open dumping, bank sampah per 100 ribu penduduk; K-Means identik.</p></footer>
+      </figure>
+    </div>
+    <div class="grid">
+      <figure class="gc s8" data-chart="ch3dCluster" data-mode="gl">
+        <figcaption class="gc-head"><div><h3 class="gc-title">Empat tipe daerah dalam tiga dimensi <span class="gc-time">2026</span></h3>
+          <p class="gc-sub">Sumbu: kepadatan penduduk (log), % terkelola (log), dan sampah tak terkelola (ton/hari, tinggi). Garis tegak menghubungkan tiap daerah ke lantai.</p></div>
+          <span class="gc-mark"><i></i>3D interaktif</span></figcaption>
+        <div class="gc-bar"><div class="gc-tabs" role="tablist"></div></div>
+        <div class="gc-body">
+          <div class="gl-stage">
+            <div id="ch3dCluster" class="chart h520 gl-chart" role="img" aria-label="Sebaran 3D daerah menurut kepadatan, persentase terkelola, dan sampah tak terkelola"></div>
+            <div class="gl-hint">Seret · putar ke segala arah</div>
+            <div class="gl-ctrl"><button class="icon-btn" data-cam="rotate" data-target="ch3dCluster">Putar</button><button class="icon-btn" data-cam="top" data-target="ch3dCluster">Atas</button><button class="icon-btn" data-cam="side" data-target="ch3dCluster">Depan</button><button class="icon-btn" data-cam="reset" data-target="ch3dCluster">Atur ulang</button></div>
+          </div>
+          <div class="gl-legend" id="legCluster"></div>
+        </div>
+        <footer class="gc-foot"><p><b>Sumber data:</b> SIPSN KLH 2026; BPS Lampung 2025 – <a href="#metode">Metode</a></p></footer>
+      </figure>
+      <div class="note s4">
+        <div class="k">Cara membaca ruang 3D</div>
+        <h3>Daerah bermasalah besar berdiri tinggi dan berada di bawah</h3>
+        <ul>
+          <li><b>Tinggi</b> titik = ton sampah tak terkelola per hari: tiga daerah prioritas menjulang paling tinggi.</li>
+          <li><b>Kedalaman</b> = % terkelola: hampir semua titik berkumpul di bawah 30%, sedangkan Lampung Selatan terpisah jauh di atas.</li>
+          <li><b>Lebar</b> = kepadatan: kota (K1) berada di ujung kanan, tetapi capaiannya tidak lebih baik.</li>
+        </ul>
+        <p class="fine">Tampilan “Atas” sama dengan grafik sebaran 2D di atasnya.</p>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="note s5">
+        <div class="k">Insight 4</div>
+        <h3>Hanya status TPA open dumping yang berasosiasi dengan capaian</h3>
+        <ul>
+          <li>TPA open dumping: ρ = <b><span data-v="rho_od"></span></b> (p = <span data-v="p_od"></span>; IK 95% <span data-v="ci_od"></span>). Tanpa Lampung Selatan arahnya sama: ρ = <span data-v="rho_od_x"></span> (p = <span data-v="p_od_x"></span>).</li>
+          <li>PDRB per kapita, kemiskinan, kepadatan, dan bank sampah tidak menunjukkan asosiasi yang terdeteksi.</li>
+          <li><b>Pesan kebijakan:</b> jangan menunggu daerah “kaya dulu”; benahi TPA-nya.</li>
+        </ul>
+        <p class="fine">Kekuatan bukti sedang: tanpa Lampung Selatan, IK 95% (<span data-v="ci_od_x"></span>) menyentuh nol.</p>
+      </div>
+      <div class="panel s7">
+        <h3>Ringkasan klaster</h3>
+        <div class="tw" style="margin-top:10px"><table id="tblKlaster"></table></div>
+        <div class="src">Tipologi dipakai sebagai alat baca, bukan klaim statistik: hasilnya peka terhadap pilihan variabel (lihat Data &amp; metode).</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 06 SIMULASI ================= -->
+<section class="block" id="simulasi" data-export="1">
+  <div class="sec-head"><div class="wrap">
+    <div class="sec-num"><b>06</b>Simulasi what-if · Menuju 2029</div>
+    <h2>Di mana <em>satu langkah</em> memberi hasil terbesar?</h2>
+    <p class="lede">Pilih skenario atau geser target. Menara 3D dan lanskap kebijakan ikut berubah: bagian neon (terkelola) naik dan bagian merah (tak terkelola) turun. Daerah yang capaiannya sudah di atas target tidak diubah. Capaian provinsi dibobot timbulan 2026.</p>
+  </div></div>
+  <div class="wrap">
+    <div class="grid">
+      <div class="panel s5">
+        <h3>Atur skenario</h3>
+        <div class="presets" id="presets" role="group" aria-label="Skenario siap pakai"></div>
+        <div class="slider">
+          <label for="rTop3">Target 3 daerah prioritas <output id="oTop3"></output></label>
+          <small id="top3Names"></small>
+          <input type="range" id="rTop3" min="0" max="100" step="1" value="0">
+        </div>
+        <div class="slider">
+          <label for="rOd">Target daerah berlabel open dumping <output id="oOd"></output></label>
+          <small id="odNames"></small>
+          <input type="range" id="rOd" min="0" max="100" step="0.1" value="0">
+        </div>
+        <div class="slider">
+          <label for="rAll">Batas minimal semua daerah <output id="oAll"></output></label>
+          <small>Setiap daerah dinaikkan minimal ke angka ini.</small>
+          <input type="range" id="rAll" min="0" max="100" step="1" value="0">
+        </div>
+        <div class="simout" id="simOut" aria-live="polite"></div>
+      </div>
+      <figure class="gc s7" data-chart="ch3dSim" data-mode="gl">
+        <figcaption class="gc-head"><div><h3 class="gc-title">Menara sampah setelah simulasi</h3>
+          <p class="gc-sub">Tinggi menara tetap = timbulan 2026. Wilayah biru = daerah yang berubah dalam skenario.</p></div>
+          <span class="gc-mark"><i></i>3D interaktif</span></figcaption>
+        <div class="gc-bar"><div class="gc-tabs" role="tablist"></div></div>
+        <div class="gc-body">
+          <div class="gl-stage">
+            <div id="ch3dSim" class="chart h520 gl-chart" role="img" aria-label="Peta 3D hasil simulasi"></div>
+            <div class="gl-hint">Seret · putar · perbesar</div>
+            <div class="gl-ctrl"><button class="icon-btn" data-cam="rotate" data-target="ch3dSim">Putar</button><button class="icon-btn" data-cam="top" data-target="ch3dSim">Atas</button><button class="icon-btn" data-cam="side" data-target="ch3dSim">Samping</button><button class="icon-btn" data-cam="reset" data-target="ch3dSim">Atur ulang</button></div>
+          </div>
+          <div class="gl-legend" id="leg3dSim"></div>
+        </div>
+        <footer class="gc-foot"><p><b>Sumber data:</b> simulasi tim atas SIPSN KLH 2026 – <a href="#metode">Metode</a></p></footer>
+      </figure>
+    </div>
+    <div class="grid">
+      <figure class="gc s8" data-chart="ch3dSurface" data-mode="gl">
+        <figcaption class="gc-head"><div><h3 class="gc-title">Lanskap kebijakan: capaian provinsi untuk setiap kombinasi target</h3>
+          <p class="gc-sub">Sumbu datar: target 3 daerah prioritas dan batas minimal semua daerah (0–100%). Tinggi dan warna: capaian provinsi. Titik biru = pengaturan Anda.</p></div>
+          <span class="gc-mark"><i></i>3D interaktif</span></figcaption>
+        <div class="gc-bar"><div class="gc-tabs" role="tablist"></div></div>
+        <div class="gc-body">
+          <div class="gl-stage">
+            <div id="ch3dSurface" class="chart h520 gl-chart" role="img" aria-label="Permukaan 3D capaian provinsi menurut kombinasi target"></div>
+            <div class="gl-hint">Seret · putar ke segala arah</div>
+            <div class="gl-ctrl"><button class="icon-btn" data-cam="rotate" data-target="ch3dSurface">Putar</button><button class="icon-btn" data-cam="top" data-target="ch3dSurface">Atas</button><button class="icon-btn" data-cam="side" data-target="ch3dSurface">Depan</button><button class="icon-btn" data-cam="reset" data-target="ch3dSurface">Atur ulang</button></div>
+          </div>
+          <div class="gl-legend" id="legSurface"></div>
+        </div>
+        <footer class="gc-foot"><p><b>Sumber data:</b> rumus simulasi yang sama, pada kisi 5 poin persentase (21 × 21 titik) – <a href="#metode">Metode</a><br>Target daerah open dumping mengikuti slider kedua.</p></footer>
+      </figure>
+      <div class="note v s4">
+        <div class="k">Cara membaca lanskap</div>
+        <h3>Tiga daerah mengangkat paling efisien, tetapi hanya semua daerah yang menembus 100%</h3>
+        <p>Sepanjang sumbu <b>3 prioritas</b>, capaian provinsi paling tinggi <b><span data-v="sim_top3_100"></span>%</b> (saat ketiganya 100%), karena <span data-v="n_other"></span> daerah lain tidak bergerak. Sepanjang sumbu <b>semua daerah</b>, permukaan naik sampai 100%.</p>
+        <p>Dua titik dengan hasil hampir sama: 3 prioritas ke 50% (<span data-v="sim_top3_50"></span>%) hanya menggerakkan 3 daerah, sedangkan semua daerah minimal 30% (<span data-v="sim_all_30"></span>%) menggerakkan <span data-v="n_below30"></span> daerah. R1 adalah lompatan paling hemat; target 2029 tetap menuntut semua daerah bergerak (R2–R4).</p>
+      </div>
+    </div>
+    <div class="grid">
+      <figure class="gc s7" data-chart="chSim">
+        <figcaption class="gc-head"><div><h3 class="gc-title">Hasil per daerah</h3>
+          <p class="gc-sub">○ capaian 2026 · ● capaian hasil simulasi (% terkelola).</p></div></figcaption>
+        <div class="gc-bar"><div class="gc-tabs" role="tablist"></div></div>
+        <div class="gc-body"><div id="chSim" class="chart h560" role="img" aria-label="Capaian per daerah sebelum dan sesudah simulasi"></div></div>
+        <footer class="gc-foot"><p><b>Sumber data:</b> simulasi tim atas SIPSN KLH 2026 – <a href="#metode">Metode</a></p></footer>
+      </figure>
+      <div class="s5" style="display:flex;flex-direction:column;gap:18px">
+        <figure class="gc" data-chart="chScen">
+          <figcaption class="gc-head"><div><h3 class="gc-title">Perbandingan skenario</h3>
+            <p class="gc-sub">Capaian provinsi (%) tiap skenario dan pengaturan Anda.</p></div></figcaption>
+          <div class="gc-bar"><div class="gc-tabs" role="tablist"></div></div>
+          <div class="gc-body"><div id="chScen" class="chart h340" role="img" aria-label="Perbandingan skenario"></div></div>
+          <footer class="gc-foot"><p><b>Sumber data:</b> simulasi tim atas SIPSN KLH 2026</p></footer>
+        </figure>
+        <div class="note v">
+          <div class="k">Cara membaca</div>
+          <h3>Fokus mengalahkan pemerataan</h3>
+          <p>Menaikkan tiga daerah prioritas ke 50% menghasilkan <b><span data-v="sim_top3_50"></span>%</b> untuk provinsi, hampir sama dengan menaikkan <b>seluruh</b> 15 daerah ke minimal 30% (<span data-v="sim_all_30"></span>%). Menaikkan semua daerah open dumping ke rata-rata daerah controlled landfill (<span data-v="cl_mean"></span>%) hanya menghasilkan <span data-v="sim_s1"></span>%.</p>
+          <p class="fine">Simulasi aritmetika untuk membandingkan skala, bukan prakiraan. Target 100% tetap menuntut semua daerah bergerak.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 07 REKOMENDASI ================= -->
+<section class="block" id="rekomendasi" data-export="1">
+  <div class="sec-head"><div class="wrap">
+    <div class="sec-num"><b>07</b>Dari insight ke solusi</div>
+    <h2>Empat rekomendasi, masing-masing dengan <em>bukti</em>, pelaku, dan indikator</h2>
+    <p class="lede">Angka besar di tiap kartu adalah dasar data rekomendasi itu. Semua angka dihitung dari data di dashboard ini.</p>
+  </div></div>
+  <div class="wrap">
+    <div class="grid" id="recCards"></div>
+    <div class="grid">
+      <div class="panel s7">
+        <h3>Langkah untuk tiga daerah prioritas (R1)</h3>
+        <div class="tw" style="margin-top:10px"><table id="tblR1"></table></div>
+        <div class="src">Kepgub Lampung G/146/V.10/HK/2025 Tabel 2.3 (TPA, 2024) dan Lampiran L.3 (rencana 2025–2029); SIPSN KLH 2026.</div>
+      </div>
+      <div class="panel s5">
+        <h3>Siapa melakukan apa</h3>
+        <div class="tw" style="margin-top:10px"><table id="tblActors"></table></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 08 DATA & METODE ================= -->
+<section class="block" id="data" data-export="1">
+  <div class="sec-head"><div class="wrap">
+    <div class="sec-num"><b>08</b>Transparansi</div>
+    <h2>Data, metode, dan <em>keterbatasan</em></h2>
+    <p class="lede">Semua angka dihitung ulang dari data mentah sumber resmi oleh kode yang dapat dijalankan ulang. Tidak ada angka data yang diketik manual di dashboard ini, dan setiap angka yang tampil diuji otomatis terhadap perhitungan Python yang terpisah.</p>
+  </div></div>
+  <div class="wrap">
+    <div class="about">
+      <h3>Tentang data ini</h3>
+      <dl class="keyinfo" id="keyinfo"></dl>
+    </div>
+    <div class="grid">
+      <div class="panel s6">
+        <h3>Sumber data</h3>
+        <ol class="list" id="srcList" style="margin-top:12px"></ol>
+        <p class="muted" id="srcNote" style="font-size:13px"></p>
+        <h3 style="margin-top:16px">Unduh data</h3>
+        <div class="dl" id="dlList"></div>
+      </div>
+      <div class="panel s6" id="metode">
+        <h3>Metode singkat</h3>
+        <ul class="list" style="margin-top:12px">
+          <li><b>% terkelola provinsi</b> = rata-rata tertimbang timbulan. <b>Sampah tak terkelola</b> = timbulan × (100 − % terkelola)/100.</li>
+          <li><b>Seri tahunan</b>: versi DLH = (pengurangan + penanganan) ÷ timbulan dari ton yang tercetak di sumber; versi KLH dan SIPSN = rata-rata tertimbang per kab/kota. Tahun tanpa angka resmi tidak diisi.</li>
+          <li><b>Laju yang dibutuhkan</b> = (100 − capaian 2026) / 3 tahun. <b>Peringkat</b> dihitung ulang dari <span data-v="n_kab_nas"></span> entri kab/kota SIPSN.</li>
+          <li><b>Korelasi</b> Spearman dengan IK 95% bootstrap (2.000 ulangan), dengan dan tanpa Lampung Selatan.</li>
+          <li><b>Klaster</b> Ward k = 4 (silhouette <span data-v="sil"></span>; Ward = K-Means; leave-one-out ARI rata-rata <span data-v="loo_mean"></span>, terendah <span data-v="loo_min"></span>).</li>
+          <li><b>Simulasi</b>: capaian tiap daerah dinaikkan ke target bila masih di bawahnya, lalu dirata-rata tertimbang timbulan.</li>
+          <li><b>Objek 3D</b>: tinggi menara sebanding dengan timbulan (ton/hari) dan ditempatkan di titik terdalam tiap wilayah; ruang klaster memakai data yang sama dengan grafik sebaran; lanskap kebijakan dihitung dengan rumus simulasi pada kisi 5 poin.</li>
+        </ul>
+        <h3 style="margin-top:16px">Keterbatasan</h3>
+        <ul class="list" style="margin-top:10px">
+          <li>Hanya 15 daerah, sehingga daya uji statistik rendah. Korelasi menunjukkan asosiasi, bukan sebab-akibat.</li>
+          <li>Klaster peka terhadap pilihan variabel (ARI <span data-v="ari_lo"></span>–<span data-v="ari_hi"></span> terhadap set variabel alternatif).</li>
+          <li>Data SIPSN per kab/kota 2021–2025 tidak dapat diakses publik, sehingga perbandingan per daerah hanya 2023 (versi KLH) dan 2026. Seri provinsi 2020–2022 hanya tersedia dalam versi DLH.</li>
+          <li>Laman grafik DLH Provinsi (sumber 2020–2022) kini hanya bisa dibuka dari jaringan intra Pemprov. Angkanya dibaca dari salinan indeks mesin pencari dan lolos 9 dari 9 uji aritmetika internal; tim menyarankan konfirmasi ke DLH Provinsi.</li>
+          <li>Untuk 2023, Kepgub juga mencetak “Total Hitungan DLH Provinsi” <span data-v="dlh23_alt"></span>%; seri ini memakai jumlah 15 kab/kota (<span data-v="dlh23"></span>%).</li>
+          <li>Angka Lampung Selatan (<span data-v="lamsel_pct"></span>%) belum terverifikasi; dashboard menampilkannya dengan dan tanpa daerah ini.</li>
+          <li>PDRB 2025 adalah angka sangat sementara BPS. Timbulan <span data-v="faktor_n"></span> kabupaten tampaknya hasil estimasi faktor seragam.</li>
+          <li>Batas wilayah bersifat indikatif (geoBoundaries 2020), bukan batas hukum. Peta 3D memakai proyeksi ortografik agar tinggi menara sebanding di seluruh peta; angka tepat ada di tooltip dan tab Tabel.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="panel s6">
+        <h3>Kamus data dan uji klaster</h3>
+        <details><summary>Definisi <span data-v="n_kamus"></span> kolom</summary><div class="tw" style="max-height:420px"><table id="tblKamus"></table></div></details>
+        <details><summary>Uji ketahanan klaster</summary><div class="tw"><table id="tblUji"></table></div></details>
+      </div>
+      <div class="panel s6">
+        <h3>Pernyataan penggunaan AI</h3>
+        <p style="color:var(--ink-2);margin-top:10px">Tim menggunakan asisten AI (Claude, Anthropic) untuk membantu menelusuri sumber, menulis kode analisis dan dashboard, serta menyusun draf teks. Seluruh angka berasal dari sumber resmi yang tercantum dan dihitung oleh kode yang disertakan dalam repositori. Interpretasi dan rekomendasi akhir menjadi tanggung jawab tim.</p>
+        <h3 style="margin-top:16px">Tentang</h3>
+        <p id="aboutTeam" style="color:var(--ink-2);margin-top:10px"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 09 KUTIP ================= -->
+<section class="block" id="kutip" data-export="1">
+  <div class="sec-head"><div class="wrap">
+    <div class="sec-num"><b>09</b>Kutip &amp; gunakan ulang</div>
+    <h2>Kutip karya ini</h2>
+    <p class="lede">Bila memakai angka, grafik, atau temuan dari dashboard ini, sebutkan karya ini beserta sumber data aslinya.</p>
+  </div></div>
+  <div class="wrap">
+    <div class="cite">
+      <div class="panel"><h3>Kutipan</h3><div class="plain" id="citePlain"></div><button class="copy" data-copy="citePlain">Salin kutipan</button></div>
+      <div class="panel"><h3>BibTeX</h3><pre id="citeBib"></pre><button class="copy" data-copy="citeBib">Salin BibTeX</button></div>
+    </div>
+    <div class="grid">
+      <div class="panel s12" id="gunakan-ulang">
+        <h3>Gunakan ulang karya ini</h3>
+        <ul class="list" style="margin-top:10px">
+          <li>Setiap kartu grafik bisa diunduh sebagai tabel CSV atau gambar PNG lewat tombol di bawahnya. Tombol <b>Bagikan</b> menyalin tautan langsung ke grafik itu.</li>
+          <li>Data mentah tetap mengikuti ketentuan masing-masing sumber: SIPSN KLH, Pemerintah Provinsi Lampung (Kepgub dan DLH), BPS, serta geoBoundaries (CC BY 3.0 IGO) untuk batas wilayah.</li>
+          <li>Kode analisis, tabel olahan, dan uji otomatis tersedia di repositori bersama dashboard ini.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site"><div class="wrap" id="footer"></div></footer>
+</div>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-hidden="true" aria-labelledby="dTitle" role="dialog">
+  <div class="dhead">
+    <div><div class="kicker">Profil daerah</div><h2 id="dTitle"></h2><div id="dBadges" style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap"></div></div>
+    <div class="dnav">
+      <button class="icon-btn" id="dPrev" aria-label="Daerah sebelumnya">‹</button>
+      <button class="icon-btn" id="dNext" aria-label="Daerah berikutnya">›</button>
+      <button class="icon-btn" id="dClose" aria-label="Tutup profil">✕</button>
+    </div>
+  </div>
+  <div class="dbody" id="dBody"></div>
+</aside>
+
+<script src="assets/echarts.min.js"></script>
+<script src="assets/echarts-gl.min.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
