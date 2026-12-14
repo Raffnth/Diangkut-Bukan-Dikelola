@@ -1,0 +1,7 @@
+k,silhouette,ARI_ward_kmeans,LOO_ARI_mean,LOO_ARI_min,set_variabel,ARI_vs_set_A
+2,0.334,1.0,0.808,-0.036,A (dipilih),
+3,0.363,1.0,0.885,-0.072,A (dipilih),
+4,0.394,1.0,0.938,0.163,A (dipilih),
+5,0.391,1.0,0.94,0.46,A (dipilih),
+4,0.272,,,,B: A + dokumen RIPS,0.191
+4,0.263,,,,"C: A, bank sampah diganti PDRB & % miskin",0.234

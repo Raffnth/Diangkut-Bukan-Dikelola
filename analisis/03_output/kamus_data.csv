@@ -1,0 +1,30 @@
+kolom,label_dashboard,definisi,satuan,sumber,tahun
+kab,Kabupaten/Kota,Nama wilayah (15 kab/kota Provinsi Lampung),-,"Kepgub Lampung G/146/V.10/HK/2025/SIPSN KLH (sampahnasional.kemenlh.go.id), Update 2026",-
+tipe,Tipe wilayah,Kabupaten atau Kota,-,"SIPSN KLH (sampahnasional.kemenlh.go.id), Update 2026",2026
+klaster,Klaster daerah,"Hasil hierarchical clustering Ward (k=4) atas % terkelola, log kepadatan, status TPA open dumping, bank sampah aktif/100rb penduduk; dikonfirmasi K-Means (ARI=1,0)",-,Dihitung tim,2026
+prioritas_top3,Daerah prioritas,TRUE untuk 3 daerah dengan sampah tak terkelola (ton/hari) terbesar,boolean,Dihitung tim,2026
+timbulan26_tpd,Timbulan sampah,Timbulan sampah rumah tangga dan sejenis,ton/hari,"SIPSN KLH (sampahnasional.kemenlh.go.id), Update 2026",2026
+terkelola26_pct,% sampah terkelola,(Pengurangan + penanganan) / timbulan; TPA open dumping tidak dihitung sebagai penanganan,%,"SIPSN KLH (sampahnasional.kemenlh.go.id), Update 2026",2026
+terkelola26_ton_hari,Sampah terkelola,Ton sampah terkelola per hari,ton/hari,"SIPSN KLH (sampahnasional.kemenlh.go.id), Update 2026",2026
+tak_terkelola26_tpd,Sampah tak terkelola,timbulan × (100 − % terkelola)/100,ton/hari,Dihitung tim,2026
+porsi_tak_terkelola_prov_pct,Porsi dari total provinsi,Sampah tak terkelola daerah / total tak terkelola 15 daerah,%,Dihitung tim,2026
+gap_ke_100_pp,Gap ke target,100 − % terkelola (target nasional 100% terkelola pada 2029),poin %,Dihitung tim,2026
+kenaikan_perlu_pp_per_thn,Laju yang dibutuhkan,gap ke target / 3 tahun (2026→2029),poin %/tahun,Dihitung tim,2026
+tpa_sipsn26,Jenis TPA (SIPSN),Jenis TPA yang tercatat di SIPSN,-,"SIPSN KLH (sampahnasional.kemenlh.go.id), Update 2026",2026
+tpa_aktual_dlh24,Operasi TPA aktual,Metode operasional aktual TPA menurut DLH Provinsi (Tabel 2.3),-,Kepgub Lampung G/146/V.10/HK/2025,2024
+status_rips,Status RIPS,Status Rencana Induk Pengelolaan Sampah,-,"SIPSN KLH (sampahnasional.kemenlh.go.id), Update 2026",2026
+bsu_aktif,Bank sampah unit aktif,Jumlah bank sampah unit aktif,unit,"SIPSN KLH (sampahnasional.kemenlh.go.id), Update 2026",2026
+bsu_aktif_per100rb,Bank sampah aktif per 100 ribu penduduk,bsu_aktif / (penduduk 2025 / 100.000),unit/100rb,Dihitung tim,2025–2026
+mrf_aktif,MRF aktif,Jumlah Material Recovery Facility 10 ton/hari aktif (kosong = tidak dilaporkan),unit,"SIPSN KLH (sampahnasional.kemenlh.go.id), Update 2026",2026
+status_psel_wte,Status PSEL/WtE,Status Pengolahan Sampah menjadi Energi Listrik,-,"SIPSN KLH (sampahnasional.kemenlh.go.id), Update 2026",2026
+status_rdf,Status RDF,Status Refuse Derived Fuel,-,"SIPSN KLH (sampahnasional.kemenlh.go.id), Update 2026",2026
+penduduk25_ribu,Jumlah penduduk,Proyeksi penduduk hasil SP2020,ribu jiwa,BPS Provinsi Lampung (tabel resmi),2025
+kepadatan25_jiwa_km2,Kepadatan penduduk,Penduduk per km²,jiwa/km²,BPS Provinsi Lampung (tabel resmi),2025
+timbulan_kg_kapita_hari,Timbulan per kapita,timbulan 2026 / penduduk 2025,kg/orang/hari,Dihitung tim,2025–2026
+miskin25_pct,% penduduk miskin,Persentase penduduk miskin (P0),%,BPS Provinsi Lampung (tabel resmi),2025
+pdrb_kapita25_juta,PDRB per kapita,PDRB atas dasar harga berlaku per kapita (angka sangat sementara),juta Rp,BPS Provinsi Lampung (tabel resmi),2025
+terkelola23_klh_pct,% terkelola versi KLH,Capaian terkelola versi KLH (open dumping tidak dihitung),%,Kepgub Lampung G/146/V.10/HK/2025 Tabel 2.1,2023
+terkelola23_dlh_pct,% terkelola versi DLH,% pengurangan + % penanganan versi DLH Provinsi (sampah diangkut ke TPA dihitung sebagai penanganan; dibatasi maks. 100),%,Kepgub Lampung G/146/V.10/HK/2025 Tabel 2.2,2023
+rencana_tps3r_baru,Rencana TPS3R baru,"Rencana pembangunan TPS3R kapasitas 5 ton/hari, 2025–2029",unit,Kepgub Lampung G/146/V.10/HK/2025 Lampiran L.3,2025–2029
+rencana_tpst,Rencana TPST,"Rencana pembangunan TPST, 2025–2029",unit,Kepgub Lampung G/146/V.10/HK/2025 Lampiran L.3,2025–2029
+flag_anomali_data,Tanda anomali data,TRUE jika selisih antarsumber/antartahun % terkelola atau penanganan > 30 poin,boolean,Dihitung tim,2023–2026
