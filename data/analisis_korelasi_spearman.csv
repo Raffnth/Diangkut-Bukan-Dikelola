@@ -1,0 +1,13 @@
+variabel,sampel,rho_spearman,p,CI95_lo,CI95_hi
+Kepadatan penduduk,semua (n=15),0.168,0.55,-0.463,0.711
+Kepadatan penduduk,tanpa Lamsel (n=14),0.068,0.817,-0.647,0.679
+PDRB per kapita 2025,semua (n=15),-0.189,0.499,-0.68,0.382
+PDRB per kapita 2025,tanpa Lamsel (n=14),-0.319,0.267,-0.766,0.299
+% penduduk miskin 2025,semua (n=15),0.079,0.781,-0.494,0.674
+% penduduk miskin 2025,tanpa Lamsel (n=14),0.007,0.982,-0.595,0.636
+Bank sampah aktif /100rb,semua (n=15),0.29,0.294,-0.347,0.775
+Bank sampah aktif /100rb,tanpa Lamsel (n=14),0.302,0.293,-0.37,0.852
+Timbulan kg/kapita,semua (n=15),0.293,0.289,-0.312,0.742
+Timbulan kg/kapita,tanpa Lamsel (n=14),0.13,0.659,-0.429,0.653
+TPA open dumping (SIPSN),semua (n=15),-0.63,0.012,-0.872,-0.165
+TPA open dumping (SIPSN),tanpa Lamsel (n=14),-0.573,0.032,-0.869,0.035
