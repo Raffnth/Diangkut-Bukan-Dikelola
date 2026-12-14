@@ -1,0 +1,16 @@
+No;Provinsi;Kota/Kabupaten;Jenis TPA;Nama TPA;Kelompok;BSU Aktif;BSU Tidak Aktif;Sampah Terkelola BSU;BSI Aktif;BSI Tidak Aktif;Sampah Terkelola BSI;Status RIPS;Link RIPS (Manual Input);Verifikasi Lapangan;Nilai Kinerja PS;Progress SA;Timbulan;% S. Terkelola;% S. Belum Terkelola
+42;Lampung;Kabupaten Lampung Selatan;Controlled Landfill;-;Diluar 343 TPA (171 Kota/Kab);8;1;1,08;3;0;0,50;Tidak Ada;-;Sudah;-;-;787.28;90,77;9,23
+49;Lampung;Kota Bandar Lampung;Open Dumping;-;343 TPA (353 Kota/Kab);12;5;0,38;2;0;0,77;Tidak Ada;-;Sudah;-;27.85;700.48;7,30;92,70
+51;Lampung;Kabupaten Lampung Tengah;Open Dumping;-;343 TPA (353 Kota/Kab);6;3;0,78;0;0;0,00;Tidak Ada;Buka;Sudah;-;66.6;693.64;9,79;90,21
+64;Lampung;Kabupaten Lampung Timur;Controlled Landfill;-;343 TPA (353 Kota/Kab);3;50;1,71;0;1;0,00;Tidak Ada;Buka;Sudah;-;-;571.29;4,66;95,34
+111;Lampung;Kabupaten Tanggamus;Controlled Landfill;-;Diluar 343 TPA (171 Kota/Kab);38;0;0,11;1;0;0,11;Ada tapi Belum Disahkan;-;Sudah;-;-;373.71;12,00;88,00
+148;Lampung;Kabupaten Lampung Utara;Open Dumping;-;343 TPA (353 Kota/Kab);4;0;0,03;0;0;0,00;Tidak Ada;Buka;Sudah;-;51.1;266.68;8,11;91,89
+183;Lampung;Kabupaten Way Kanan;Controlled Landfill;-;343 TPA (353 Kota/Kab);18;10;0,01;2;0;0,20;Ada tapi Belum Disahkan;Buka;Sudah;-;-;198.02;12,32;87,68
+184;Lampung;Kabupaten Pesawaran;Open Dumping;-;343 TPA (353 Kota/Kab);22;0;0,48;1;0;0,34;Dalam Perencanaan;Buka;Sudah;-;46.2;197.67;7,11;92,89
+205;Lampung;Kabupaten Tulang Bawang;Controlled Landfill;-;Diluar 343 TPA (171 Kota/Kab);3;3;0,11;0;0;0,00;Tidak Ada;-;Sudah;-;-;180.12;10,13;89,87
+214;Lampung;Kabupaten Pringsewu;Open Dumping;-;343 TPA (353 Kota/Kab);3;16;0,15;0;0;0,00;Ada (Draft) tapi Belum Disahkan;-;Sudah;-;-;174.89;7,60;92,40
+284;Lampung;Kabupaten Lampung Barat;Controlled Landfill;-;Diluar 343 TPA (171 Kota/Kab);0;0;0,00;1;0;0,02;Belum ada informasi;-;Sudah;-;-;126.36;28,10;71,90
+298;Lampung;Kabupaten Tulang Bawang Barat;Open Dumping;-;343 TPA (353 Kota/Kab);11;6;3,87;0;0;0,00;Ada (Draft) tapi Belum Disahkan;Buka;Sudah;-;68.75;118.19;3,27;96,73
+313;Lampung;Kota Metro;Open Dumping;-;Diluar 343 TPA (171 Kota/Kab);23;0;0,97;1;0;0,77;Tidak Ada;-;Sudah;-;-;111.77;11,98;88,02
+342;Lampung;Kabupaten Mesuji;Open Dumping;-;343 TPA (353 Kota/Kab);0;0;0,00;0;0;0,00;Ada (Draft) tapi Belum Disahkan;Buka;Sudah;-;78;97.58;0,86;99,14
+399;Lampung;Kabupaten Pesisir Barat;Open Dumping;-;343 TPA (353 Kota/Kab);0;1;0,00;0;0;0,00;Tidak Ada;-;Sudah;-;54;69.45;0,40;99,60
