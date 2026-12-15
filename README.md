@@ -25,7 +25,7 @@ Tata letaknya mengikuti gaya publikasi data internasional: kepala artikel dengan
 | Akar masalah | Korelasi Spearman dengan IK 95% bootstrap, 4 klaster daerah, ruang tipe daerah 3D yang bisa diputar ke segala arah | Insight 4 |
 | Simulasi 2029 | 7 skenario siap pakai, 3 slider what-if, menara 3D yang berubah mengikuti skenario, lanskap kebijakan 3D (capaian provinsi untuk setiap kombinasi target) | — |
 | Rekomendasi | R1–R4, langkah untuk 3 daerah prioritas, peta pemangku kepentingan | R1–R4 |
-| Data & metode | Tentang data ini, sumber, metode, keterbatasan, kamus data, uji klaster, unduhan, pernyataan penggunaan AI | — |
+| Data & metode | Tentang data ini, sumber, metode, keterbatasan, kamus data, uji klaster, unduhan | — |
 | Kutip & gunakan ulang | Kutipan teks dan BibTeX yang bisa disalin | — |
 | Profil daerah | Profil lengkap tiap kab/kota, dibuka dengan klik di grafik, peta, atau tabel | — |
 
