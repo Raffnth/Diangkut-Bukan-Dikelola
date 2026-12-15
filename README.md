@@ -96,7 +96,3 @@ Rincian cara pengambilan dan uji setiap tabel ada di `analisis/SUMBER_DATA.md`. 
 - Font Archivo, SIL Open Font License 1.1 (`assets/fonts/ARCHIVO_LICENSE_OFL.txt`)
 - Font IBM Plex Sans, SIL Open Font License 1.1 (`assets/fonts/IBM_PLEX_LICENSE_OFL.txt`)
 - Batas wilayah dari geoBoundaries, CC BY 3.0 IGO; atribusi tercantum di dashboard
-
-## Pernyataan penggunaan AI
-
-Tim menggunakan asisten AI (Claude, Anthropic) untuk membantu menelusuri sumber, menulis kode analisis dan dashboard, serta menyusun draf teks. Seluruh angka berasal dari sumber resmi yang tercantum dan dihitung oleh kode di repositori ini.
