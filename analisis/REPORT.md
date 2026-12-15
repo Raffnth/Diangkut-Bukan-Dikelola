@@ -297,4 +297,4 @@ lokasi_peta = CONCAT(CONCAT(CASE WHEN tipe = "Kota" THEN "Kota " ELSE "Kabupaten
 
 1. Bangun dashboard Looker Studio sesuai bagian 6 dan jalankan uji wajibnya.
 2. Tulis teks insight dan rekomendasi di dashboard. Setiap angka di dashboard harus sama dengan laporan ini.
-3. Mulai draf RINGKASAN 3 halaman (A4, Times New Roman 12, spasi 1,5), termasuk pernyataan penggunaan AI.
+3. Mulai draf RINGKASAN 3 halaman (A4, Times New Roman 12, spasi 1,5).
