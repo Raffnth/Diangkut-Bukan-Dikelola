@@ -88,7 +88,9 @@ Untuk uji dan ekspor PDF, pasang dulu kebutuhannya dengan `pip install pandas pl
 
 Rincian cara pengambilan dan uji setiap tabel ada di `analisis/SUMBER_DATA.md`. Temuan lengkap ada di `analisis/REPORT.md`.
 
-## Lisensi pihak ketiga
+## Lisensi
+
+Kode dan dokumentasi buatan tim dirilis dengan [Lisensi MIT](LICENSE). Hak atas data mentah tetap pada institusi penerbitnya (lihat `DATASET.md`). Komponen pihak ketiga memakai lisensinya sendiri:
 
 - Apache ECharts 5.6.0, Apache License 2.0 (`assets/ECHARTS_LICENSE.txt`)
 - ECharts GL 2.0.9, BSD 3-Clause (`assets/ECHARTS_GL_LICENSE.txt`)
